@@ -1,1 +1,1 @@
-# Library.C_bp
+library.c was a final project for basic programming course in Computer science faculty of AmirKabir University of Tecknology with C language in which creating menue and reading txt files as database was the real objective and the menue is a terminal UI in which user can interact with the application.
