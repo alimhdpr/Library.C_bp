@@ -1,0 +1,7 @@
+bookname/author/major|bvailablenum
+shazdehkoochooloo/antoine/public|2
+shahnameh/ferdosi/adabiat|4
+golestan/Saadi/adabiat|5
+hesabdari1&2/Abbas/hesabdari|1
+
+ehshgh/zare/public|4

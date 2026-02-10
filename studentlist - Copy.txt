@@ -1,0 +1,6 @@
+student/password|major[lendedbooks]
+ALI/privatepass|computerscience[]
+taghali/alikooni|math[]
+Afsane/Afsimhd|hesabdari[]
+MAhmood/piri|keshaarzi[]
+firoozi/majaz|adabiat[]
